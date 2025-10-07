@@ -1,0 +1,9 @@
+#! /bin/sh
+#
+# Created by configure
+
+CPPFLAGS='-I/opt/homebrew/opt/unixodbc/include' \
+LDFLAGS='-L/opt/homebrew/opt/unixodbc/lib' \
+'./configure' \
+'--with-php-config=/Applications/XAMPP/bin/php-config' \
+"$@"
